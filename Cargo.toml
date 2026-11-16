@@ -1,0 +1,10 @@
+[package]
+name = "SigmaOS-layer-7"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "SigmaOS layer-7 component"
+
+[lib]
+name = "layer_7"
+path = "src/lib.rs"
