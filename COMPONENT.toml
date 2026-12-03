@@ -1,0 +1,12 @@
+[component]
+name = "sigmaos-layer-7"
+kind = "component"
+version = "0.1.0"
+license = "GPL-3.0-or-later"
+id = "sigmaos-layer-7"
+description = "SigmaOS sigmaos-layer-7 component"
+
+[component.metadata]
+category = "sigmaos"
+branch = "master"
+docs = "github-wiki"
