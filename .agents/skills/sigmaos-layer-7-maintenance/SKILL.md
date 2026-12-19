@@ -1,6 +1,6 @@
 ---
 name: sigmaos-layer-7-maintenance
-description: Maintain SigmaOS-layer-7 (sigmaos): SigmaOS sigmaos-layer-7 component
+description: "Maintain SigmaOS-layer-7 (sigmaos): SigmaOS sigmaos-layer-7 component"
 ---
 
 # SigmaOS-layer-7 Maintenance & Parity Skill
