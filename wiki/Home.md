@@ -1,6 +1,6 @@
 # SigmaOS-layer-7
 
-SigmaOS sigmaos-layer-7 component
+Layer 7 component for SigmaOS.
 
 ## Overview
 
