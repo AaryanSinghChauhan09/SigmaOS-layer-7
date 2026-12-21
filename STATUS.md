@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS sigmaos-layer-7 component
+- **Description:** OSI layer 7 (application): HTTP/1.1 message parsing - request/status lines, header block, body splitting
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `sigmaos-layer-7` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
