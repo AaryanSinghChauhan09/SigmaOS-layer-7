@@ -4,7 +4,7 @@ kind = "component"
 version = "0.1.0"
 license = "GPL-3.0-or-later"
 id = "sigmaos-layer-7"
-description = "Layer 7 component for SigmaOS"
+description = "OSI Layer 7 (application-layer) component model"
 
 [component.metadata]
 category = "sigmaos"
