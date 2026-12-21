@@ -10,3 +10,6 @@ description = "Layer 7 component for SigmaOS"
 category = "sigmaos"
 branch = "master"
 docs = "github-wiki"
+
+[maturity]
+status = "implemented"
