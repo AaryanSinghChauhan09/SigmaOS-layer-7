@@ -4,7 +4,7 @@ Layer 7 component for SigmaOS.
 
 ## Overview
 
-`SigmaOS-layer-7` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-layer-7` — OSI layer 7 (application): HTTP/1.1 message parsing - request/status lines, header block, body splitting. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
