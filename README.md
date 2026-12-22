@@ -1,6 +1,6 @@
 # SigmaOS-layer-7
 
-- **Description:** Layer 7 component for SigmaOS
+- **Description:** OSI layer 7 (application): HTTP/1.1 message parsing - request/status lines, header block, body splitting
 - **Kind:** component
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~297 non-empty LOC

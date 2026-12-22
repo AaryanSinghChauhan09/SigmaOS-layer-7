@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-layer-7
-- **Description:** OSI Layer 7 (application-layer) component model
+- **Description:** OSI layer 7 (application): HTTP/1.1 message parsing - request/status lines, header block, body splitting
 - **Implementation:** Rust — 2 source file(s), ~297 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 2
