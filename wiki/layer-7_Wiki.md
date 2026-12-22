@@ -6,7 +6,7 @@ SigmaOS sigmaos-layer-7 component
 
 SigmaOS-layer-7 is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `layer-7`, `sigmaos-layer-7`
 
 **Depends on:** (none)
 
