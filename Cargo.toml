@@ -3,7 +3,7 @@ name = "SigmaOS-layer-7"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS layer-7 component"
+description = "OSI layer 7 (application): HTTP/1.1 message parsing - request/status lines, header block, body splitting"
 
 [lib]
 name = "layer_7"
