@@ -2,9 +2,9 @@
 
 - **Description:** OSI layer 7 (application): HTTP/1.1 message parsing - request/status lines, header block, body splitting
 - **Kind:** component
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~297 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `layer-7`, `sigmaos-layer-7`
 
 ## Quick start
